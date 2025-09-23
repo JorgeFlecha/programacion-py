@@ -1,5 +1,5 @@
 def run(base: float, height: float) -> float:
-    area = (1/2)* (base*height)
+    # TODO
     return area
 
 
